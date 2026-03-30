@@ -1,0 +1,13 @@
+{
+  "name": "todo-desktop-electron",
+  "version": "1.0.0",
+  "description": "Desktop to-do list with priorities (Electron + JSON storage).",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "latest"
+  }
+}

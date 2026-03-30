@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Manager To-Do</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1>Task Manager To-Do</h1>
+        <p class="subtitle">Add, edit, complete, and prioritize your tasks.</p>
+      </header>
+
+      <section class="panel">
+        <form id="taskForm" class="form">
+          <div class="field">
+            <label for="taskText">Task</label>
+            <input
+              id="taskText"
+              name="taskText"
+              type="text"
+              placeholder="e.g., Submit report"
+              autocomplete="off"
+              required
+            />
+          </div>
+
+          <div class="field">
+            <label for="taskPriority">Priority</label>
+            <select id="taskPriority" name="taskPriority">
+              <option value="low">Low</option>
+              <option value="medium" selected>Medium</option>
+              <option value="high">High</option>
+            </select>
+          </div>
+
+          <div class="actions">
+            <button id="addBtn" type="submit">Add</button>
+            <button id="clearCompletedBtn" type="button" class="secondary">
+              Clear completed
+            </button>
+          </div>
+        </form>
+
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+
+        <ul id="taskList" class="taskList" aria-label="Task list"></ul>
+      </section>
+    </main>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>
+
